@@ -1,5 +1,3 @@
-# Cargo Hauler Operations Manual
-
 ## Introduction
 
 Welcome to the **Cargo Hauler Operations Manual**. You are about to embark on an interstellar journey, navigating the vast expanse of the Eryxian Universe in your brand new, or slightly used Cargo Hauler. This manual is your comprehensive guide to mastering the art of space trading, passenger transport, express delivery, research, construction, or security missions. Whether you're a seasoned pilot-operator or a novice captain, this manual will equip you with the knowledge and skills needed to succeed in your interstellar endeavors.
